@@ -10,7 +10,8 @@ ROSと統合されたGazeboのURDFモデル。
 `run_nav.sh` - 既に作成されたマップと "移動ベース"ノードを含むRunnig起動ファイル。
 `run_teleop.sh` - ロボットの制御を可能にするRunnig teleop_twist_keyboard。
 ## 2. Tips
-* 2.ヒント
+* 2.ヒント  
+
 レーザースキャンに問題がある場合は、専用のグラフィックカードがない（または適切なドライバがない）ことを意味します。  
 そうであれば、`/rosbot_description/urdf/rosbot_gazebo`ファイルでいくつか変更する必要があります：
 
